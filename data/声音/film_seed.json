@@ -1,0 +1,21 @@
+{
+  "samples": 21552000,
+  "rate": 48000,
+  "channels": 2,
+  "pre": {
+    "integrated": -19.5,
+    "range": 6.4,
+    "peak": -0.2
+  },
+  "gain": 3.0,
+  "master": {
+    "integrated": -16.6,
+    "range": 6.6,
+    "peak": -1.6
+  },
+  "tracks": [
+    "voice/seed3/film/narration.wav",
+    "score/output/ZhaoHui-score.wav",
+    "audio/soundscape.wav"
+  ]
+}

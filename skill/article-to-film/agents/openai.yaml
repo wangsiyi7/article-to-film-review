@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章转电影"
+  short_description: "从作者原稿到样片与成片，管理制作范围、并行分工和交付验收"
+  default_prompt: "使用 $article-to-film 整理这篇文章的改编目标、叙事转折、影像路线、验收证据与制作边界，按我指定的阶段推进。"

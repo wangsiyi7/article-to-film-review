@@ -1,0 +1,8 @@
+*.dpapi
+*.pem
+*.env
+.env*
+*.jsonl
+*.log.tmp
+__pycache__/
+~$*

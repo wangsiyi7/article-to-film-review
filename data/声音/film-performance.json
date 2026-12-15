@@ -1,0 +1,626 @@
+[
+ {
+  "line": 1,
+  "source": "line001.wav",
+  "tempo": 0.947,
+  "seconds": 3.04223,
+  "characters": 8,
+  "peak": 0.554204
+ },
+ {
+  "line": 2,
+  "source": "line001.wav",
+  "tempo": 1.0,
+  "seconds": 4.526,
+  "characters": 10,
+  "peak": 0.55205
+ },
+ {
+  "line": 3,
+  "source": "line003.wav",
+  "tempo": 0.947,
+  "seconds": 4.42027,
+  "characters": 12,
+  "peak": 0.570967
+ },
+ {
+  "line": 4,
+  "source": "line003.wav",
+  "tempo": 0.947,
+  "seconds": 3.91129,
+  "characters": 13,
+  "peak": 0.48238
+ },
+ {
+  "line": 5,
+  "source": "line003.wav",
+  "tempo": 0.947,
+  "seconds": 1.50052,
+  "characters": 4,
+  "peak": 0.600107
+ },
+ {
+  "line": 6,
+  "source": "line003.wav",
+  "tempo": 0.947,
+  "seconds": 3.20063,
+  "characters": 12,
+  "peak": 0.425344
+ },
+ {
+  "line": 7,
+  "source": "line007.wav",
+  "tempo": 0.947,
+  "seconds": 3.69167,
+  "characters": 15,
+  "peak": 0.656552
+ },
+ {
+  "line": 8,
+  "source": "line007.wav",
+  "tempo": 0.947,
+  "seconds": 3.40654,
+  "characters": 13,
+  "peak": 0.442644
+ },
+ {
+  "line": 9,
+  "source": "line009.wav",
+  "tempo": 0.947,
+  "seconds": 1.12987,
+  "characters": 4,
+  "peak": 0.488173
+ },
+ {
+  "line": 10,
+  "source": "line009.wav",
+  "tempo": 1.0,
+  "seconds": 5.15071,
+  "characters": 14,
+  "peak": 0.542988
+ },
+ {
+  "line": 11,
+  "source": "line011.wav",
+  "tempo": 0.947,
+  "seconds": 4.95038,
+  "characters": 19,
+  "peak": 0.562086
+ },
+ {
+  "line": 12,
+  "source": "line011.wav",
+  "tempo": 0.955,
+  "seconds": 3.84313,
+  "characters": 10,
+  "peak": 0.465449
+ },
+ {
+  "line": 13,
+  "source": "line011.wav",
+  "tempo": 0.947,
+  "seconds": 3.40079,
+  "characters": 10,
+  "peak": 0.588311
+ },
+ {
+  "line": 14,
+  "source": "line014.wav",
+  "tempo": 0.947,
+  "seconds": 1.1394,
+  "characters": 3,
+  "peak": 0.420345
+ },
+ {
+  "line": 15,
+  "source": "line015.wav",
+  "tempo": 1.0,
+  "seconds": 3.895,
+  "characters": 10,
+  "peak": 0.473507
+ },
+ {
+  "line": 16,
+  "source": "line015.wav",
+  "tempo": 0.947,
+  "seconds": 4.51835,
+  "characters": 14,
+  "peak": 0.42627
+ },
+ {
+  "line": 17,
+  "source": "line017.wav",
+  "tempo": 0.947,
+  "seconds": 1.50052,
+  "characters": 5,
+  "peak": 0.397637
+ },
+ {
+  "line": 18,
+  "source": "line017.wav",
+  "tempo": 0.947,
+  "seconds": 1.64885,
+  "characters": 4,
+  "peak": 0.454648
+ },
+ {
+  "line": 19,
+  "source": "line019_pick.wav",
+  "tempo": 0.9827,
+  "seconds": 3.49146,
+  "characters": 9,
+  "peak": 0.451223
+ },
+ {
+  "line": 20,
+  "source": "line020_pick.wav",
+  "tempo": 0.947,
+  "seconds": 3.39479,
+  "characters": 10,
+  "peak": 0.794
+ },
+ {
+  "line": 21,
+  "source": "line019.wav",
+  "tempo": 0.947,
+  "seconds": 3.96094,
+  "characters": 14,
+  "peak": 0.360496
+ },
+ {
+  "line": 22,
+  "source": "line022.wav",
+  "tempo": 0.947,
+  "seconds": 1.19958,
+  "characters": 4,
+  "peak": 0.439845
+ },
+ {
+  "line": 23,
+  "source": "line022.wav",
+  "tempo": 1.0,
+  "seconds": 5.176,
+  "characters": 14,
+  "peak": 0.555124
+ },
+ {
+  "line": 24,
+  "source": "line024.wav",
+  "tempo": 0.947,
+  "seconds": 4.23021,
+  "characters": 14,
+  "peak": 0.794
+ },
+ {
+  "line": 25,
+  "source": "line024.wav",
+  "tempo": 0.947,
+  "seconds": 5.302,
+  "characters": 20,
+  "peak": 0.577497
+ },
+ {
+  "line": 26,
+  "source": "line026.wav",
+  "tempo": 0.947,
+  "seconds": 2.19219,
+  "characters": 7,
+  "peak": 0.794
+ },
+ {
+  "line": 27,
+  "source": "line026.wav",
+  "tempo": 0.947,
+  "seconds": 6.467,
+  "characters": 21,
+  "peak": 0.615487
+ },
+ {
+  "line": 28,
+  "source": "line028.wav",
+  "tempo": 0.947,
+  "seconds": 3.27244,
+  "characters": 10,
+  "peak": 0.597853
+ },
+ {
+  "line": 29,
+  "source": "line028.wav",
+  "tempo": 0.947,
+  "seconds": 3.41002,
+  "characters": 9,
+  "peak": 0.514916
+ },
+ {
+  "line": 30,
+  "source": "line030.wav",
+  "tempo": 0.947,
+  "seconds": 3.82894,
+  "characters": 15,
+  "peak": 0.64169
+ },
+ {
+  "line": 31,
+  "source": "line030.wav",
+  "tempo": 0.947,
+  "seconds": 2.80781,
+  "characters": 8,
+  "peak": 0.566987
+ },
+ {
+  "line": 32,
+  "source": "line032.wav",
+  "tempo": 0.947,
+  "seconds": 1.1341,
+  "characters": 4,
+  "peak": 0.470863
+ },
+ {
+  "line": 33,
+  "source": "line032.wav",
+  "tempo": 1.0,
+  "seconds": 5.385,
+  "characters": 14,
+  "peak": 0.460595
+ },
+ {
+  "line": 34,
+  "source": "line032.wav",
+  "tempo": 1.0,
+  "seconds": 5.126,
+  "characters": 14,
+  "peak": 0.409187
+ },
+ {
+  "line": 35,
+  "source": "line035.wav",
+  "tempo": 0.9883,
+  "seconds": 3.23696,
+  "characters": 8,
+  "peak": 0.702133
+ },
+ {
+  "line": 36,
+  "source": "line035.wav",
+  "tempo": 0.947,
+  "seconds": 3.019,
+  "characters": 10,
+  "peak": 0.37374
+ },
+ {
+  "line": 37,
+  "source": "line035.wav",
+  "tempo": 0.947,
+  "seconds": 4.08765,
+  "characters": 15,
+  "peak": 0.445752
+ },
+ {
+  "line": 38,
+  "source": "line038.wav",
+  "tempo": 0.947,
+  "seconds": 2.42977,
+  "characters": 10,
+  "peak": 0.732115
+ },
+ {
+  "line": 39,
+  "source": "line038.wav",
+  "tempo": 0.947,
+  "seconds": 1.69588,
+  "characters": 6,
+  "peak": 0.544981
+ },
+ {
+  "line": 40,
+  "source": "line038.wav",
+  "tempo": 0.947,
+  "seconds": 2.45406,
+  "characters": 9,
+  "peak": 0.560659
+ },
+ {
+  "line": 41,
+  "source": "line041.wav",
+  "tempo": 0.947,
+  "seconds": 2.46146,
+  "characters": 11,
+  "peak": 0.682407
+ },
+ {
+  "line": 42,
+  "source": "line041.wav",
+  "tempo": 0.947,
+  "seconds": 2.04962,
+  "characters": 4,
+  "peak": 0.462147
+ },
+ {
+  "line": 43,
+  "source": "line043.wav",
+  "tempo": 1.0,
+  "seconds": 5.685,
+  "characters": 14,
+  "peak": 0.537504
+ },
+ {
+  "line": 44,
+  "source": "line043.wav",
+  "tempo": 0.947,
+  "seconds": 3.03169,
+  "characters": 10,
+  "peak": 0.421736
+ },
+ {
+  "line": 45,
+  "source": "line043.wav",
+  "tempo": 0.947,
+  "seconds": 2.50369,
+  "characters": 7,
+  "peak": 0.535869
+ },
+ {
+  "line": 46,
+  "source": "line046.wav",
+  "tempo": 0.947,
+  "seconds": 1.2925,
+  "characters": 4,
+  "peak": 0.715813
+ },
+ {
+  "line": 47,
+  "source": "line046.wav",
+  "tempo": 0.947,
+  "seconds": 3.3115,
+  "characters": 10,
+  "peak": 0.675693
+ },
+ {
+  "line": 48,
+  "source": "line046.wav",
+  "tempo": 0.947,
+  "seconds": 1.52694,
+  "characters": 6,
+  "peak": 0.787893
+ },
+ {
+  "line": 49,
+  "source": "line049.wav",
+  "tempo": 0.947,
+  "seconds": 2.67794,
+  "characters": 8,
+  "peak": 0.771875
+ },
+ {
+  "line": 50,
+  "source": "line049.wav",
+  "tempo": 0.947,
+  "seconds": 2.61456,
+  "characters": 8,
+  "peak": 0.758784
+ },
+ {
+  "line": 51,
+  "source": "line051.wav",
+  "tempo": 0.947,
+  "seconds": 2.73073,
+  "characters": 12,
+  "peak": 0.602062
+ },
+ {
+  "line": 52,
+  "source": "line051.wav",
+  "tempo": 0.947,
+  "seconds": 2.53538,
+  "characters": 8,
+  "peak": 0.774952
+ },
+ {
+  "line": 53,
+  "source": "line053.wav",
+  "tempo": 1.0,
+  "seconds": 5.711,
+  "characters": 14,
+  "peak": 0.737481
+ },
+ {
+  "line": 54,
+  "source": "line053.wav",
+  "tempo": 0.947,
+  "seconds": 3.11617,
+  "characters": 8,
+  "peak": 0.561356
+ },
+ {
+  "line": 55,
+  "source": "line055.wav",
+  "tempo": 0.947,
+  "seconds": 3.132,
+  "characters": 10,
+  "peak": 0.794
+ },
+ {
+  "line": 56,
+  "source": "line055.wav",
+  "tempo": 0.947,
+  "seconds": 1.60402,
+  "characters": 4,
+  "peak": 0.597861
+ },
+ {
+  "line": 57,
+  "source": "line057.wav",
+  "tempo": 0.947,
+  "seconds": 0.98838,
+  "characters": 3,
+  "peak": 0.413217
+ },
+ {
+  "line": 58,
+  "source": "line057.wav",
+  "tempo": 0.947,
+  "seconds": 2.93665,
+  "characters": 10,
+  "peak": 0.485519
+ },
+ {
+  "line": 59,
+  "source": "line057.wav",
+  "tempo": 0.947,
+  "seconds": 3.21731,
+  "characters": 10,
+  "peak": 0.550182
+ },
+ {
+  "line": 60,
+  "source": "line060.wav",
+  "tempo": 0.947,
+  "seconds": 4.547,
+  "characters": 16,
+  "peak": 0.794
+ },
+ {
+  "line": 61,
+  "source": "line060.wav",
+  "tempo": 0.947,
+  "seconds": 4.3886,
+  "characters": 13,
+  "peak": 0.474612
+ },
+ {
+  "line": 62,
+  "source": "line062.wav",
+  "tempo": 0.947,
+  "seconds": 2.35375,
+  "characters": 10,
+  "peak": 0.794
+ },
+ {
+  "line": 63,
+  "source": "line062.wav",
+  "tempo": 0.947,
+  "seconds": 2.60675,
+  "characters": 7,
+  "peak": 0.600908
+ },
+ {
+  "line": 64,
+  "source": "line064.wav",
+  "tempo": 0.947,
+  "seconds": 3.50475,
+  "characters": 9,
+  "peak": 0.70052
+ },
+ {
+  "line": 65,
+  "source": "line064.wav",
+  "tempo": 0.947,
+  "seconds": 1.2946,
+  "characters": 4,
+  "peak": 0.530701
+ },
+ {
+  "line": 66,
+  "source": "line066.wav",
+  "tempo": 0.947,
+  "seconds": 2.95038,
+  "characters": 10,
+  "peak": 0.794
+ },
+ {
+  "line": 67,
+  "source": "line066.wav",
+  "tempo": 0.947,
+  "seconds": 5.41896,
+  "characters": 20,
+  "peak": 0.603131
+ },
+ {
+  "line": 68,
+  "source": "line068.wav",
+  "tempo": 0.947,
+  "seconds": 3.34635,
+  "characters": 14,
+  "peak": 0.794
+ },
+ {
+  "line": 69,
+  "source": "line068.wav",
+  "tempo": 0.947,
+  "seconds": 0.99394,
+  "characters": 2,
+  "peak": 0.794
+ },
+ {
+  "line": 70,
+  "source": "line070.wav",
+  "tempo": 0.947,
+  "seconds": 5.48679,
+  "characters": 21,
+  "peak": 0.531334
+ },
+ {
+  "line": 71,
+  "source": "line070.wav",
+  "tempo": 0.947,
+  "seconds": 3.64731,
+  "characters": 14,
+  "peak": 0.5539
+ },
+ {
+  "line": 72,
+  "source": "line072.wav",
+  "tempo": 0.947,
+  "seconds": 2.8606,
+  "characters": 11,
+  "peak": 0.521986
+ },
+ {
+  "line": 73,
+  "source": "line072.wav",
+  "tempo": 0.947,
+  "seconds": 3.06335,
+  "characters": 13,
+  "peak": 0.629227
+ },
+ {
+  "line": 74,
+  "source": "line074.wav",
+  "tempo": 0.947,
+  "seconds": 1.94721,
+  "characters": 6,
+  "peak": 0.794
+ },
+ {
+  "line": 75,
+  "source": "line074.wav",
+  "tempo": 0.947,
+  "seconds": 2.50898,
+  "characters": 8,
+  "peak": 0.570553
+ },
+ {
+  "line": 76,
+  "source": "line076.wav",
+  "tempo": 1.0,
+  "seconds": 5.341,
+  "characters": 14,
+  "peak": 0.727387
+ },
+ {
+  "line": 77,
+  "source": "line076.wav",
+  "tempo": 1.0,
+  "seconds": 7.506,
+  "characters": 24,
+  "peak": 0.544779
+ },
+ {
+  "line": 78,
+  "source": "line078.wav",
+  "tempo": 0.947,
+  "seconds": 4.26504,
+  "characters": 12,
+  "peak": 0.794
+ }
+]

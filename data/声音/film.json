@@ -1,0 +1,21 @@
+{
+  "samples": 21552000,
+  "rate": 48000,
+  "channels": 2,
+  "pre": {
+    "integrated": -19.2,
+    "range": 6.0,
+    "peak": -0.2
+  },
+  "gain": 2.6999999999999993,
+  "master": {
+    "integrated": -16.9,
+    "range": 5.9,
+    "peak": -1.7
+  },
+  "tracks": [
+    "voice/intimate/narration.wav",
+    "score/output/ZhaoHui-score.wav",
+    "audio/soundscape.wav"
+  ]
+}

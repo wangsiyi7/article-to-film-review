@@ -1,0 +1,889 @@
+{
+ "file": "曌·慧 · 原作伴读 · 4K.mp4",
+ "sha256": "4a30a4d24a17302b47995b057adebb73d57a6d2eec8ed0b45acb1c0b5e955c1d",
+ "frames": 13634,
+ "subtitles": 1400,
+ "streams": [
+  [
+   "audio",
+   "普通话 · 云舟 · 豆包 TTS 3.0",
+   1
+  ],
+  [
+   "audio",
+   "无旁白 · 音乐与环境声",
+   0
+  ],
+  [
+   "audio",
+   "普通话 · 本地备选配音",
+   0
+  ],
+  [
+   "subtitle",
+   "简体中文 · 云舟",
+   1
+  ],
+  [
+   "subtitle",
+   "简体中文 · 备选配音",
+   0
+  ]
+ ],
+ "shots": [
+  {
+   "shot": "drop",
+   "count": 205,
+   "brightness": 29.78,
+   "minimum": 0.0,
+   "contrast": 18.441589404085136,
+   "motion": 1.89263,
+   "repeat": 1
+  },
+  {
+   "shot": "zhaohui",
+   "count": 207,
+   "brightness": 62.45,
+   "minimum": 76.0,
+   "contrast": 20.63176881446851,
+   "motion": 0.6321,
+   "repeat": 0
+  },
+  {
+   "shot": "morning",
+   "count": 149,
+   "brightness": 165.65,
+   "minimum": 192.0,
+   "contrast": 27.731418518266654,
+   "motion": 3.5563,
+   "repeat": 0
+  },
+  {
+   "shot": "reeds",
+   "count": 157,
+   "brightness": 176.85,
+   "minimum": 229.0,
+   "contrast": 26.687013581886834,
+   "motion": 2.77144,
+   "repeat": 0
+  },
+  {
+   "shot": "dew",
+   "count": 136,
+   "brightness": 148.77,
+   "minimum": 215.0,
+   "contrast": 36.88526242785828,
+   "motion": 5.62112,
+   "repeat": 0
+  },
+  {
+   "shot": "blackwhite",
+   "count": 167,
+   "brightness": 93.98,
+   "minimum": 225.0,
+   "contrast": 55.732051754239464,
+   "motion": 3.12166,
+   "repeat": 0
+  },
+  {
+   "shot": "phantom",
+   "count": 197,
+   "brightness": 74.97,
+   "minimum": 219.0,
+   "contrast": 19.993428432239835,
+   "motion": 3.00402,
+   "repeat": 0
+  },
+  {
+   "shot": "point",
+   "count": 74,
+   "brightness": 151.09,
+   "minimum": 230.0,
+   "contrast": 47.55076378012829,
+   "motion": 5.47084,
+   "repeat": 0
+  },
+  {
+   "shot": "tundra",
+   "count": 154,
+   "brightness": 145.39,
+   "minimum": 230.0,
+   "contrast": 23.69693877840939,
+   "motion": 4.37211,
+   "repeat": 0
+  },
+  {
+   "shot": "kin",
+   "count": 143,
+   "brightness": 136.55,
+   "minimum": 233.0,
+   "contrast": 24.035090592176388,
+   "motion": 5.5259,
+   "repeat": 0
+  },
+  {
+   "shot": "empty_sky",
+   "count": 170,
+   "brightness": 138.59,
+   "minimum": 213.0,
+   "contrast": 21.160496118439045,
+   "motion": 3.12433,
+   "repeat": 0
+  },
+  {
+   "shot": "south",
+   "count": 201,
+   "brightness": 104.87,
+   "minimum": 235.0,
+   "contrast": 33.742229070924765,
+   "motion": 3.19145,
+   "repeat": 0
+  },
+  {
+   "shot": "october",
+   "count": 232,
+   "brightness": 157.6,
+   "minimum": 234.0,
+   "contrast": 31.762065823842313,
+   "motion": 5.51277,
+   "repeat": 0
+  },
+  {
+   "shot": "pickinglight",
+   "count": 174,
+   "brightness": 160.15,
+   "minimum": 235.0,
+   "contrast": 33.57217324430853,
+   "motion": 2.40157,
+   "repeat": 0
+  },
+  {
+   "shot": "grass",
+   "count": 137,
+   "brightness": 159.78,
+   "minimum": 216.0,
+   "contrast": 26.688240969531204,
+   "motion": 5.63768,
+   "repeat": 0
+  },
+  {
+   "shot": "wade",
+   "count": 113,
+   "brightness": 101.19,
+   "minimum": 233.0,
+   "contrast": 34.91986395249441,
+   "motion": 7.80259,
+   "repeat": 0
+  },
+  {
+   "shot": "reedpath",
+   "count": 148,
+   "brightness": 156.16,
+   "minimum": 217.0,
+   "contrast": 28.835460367296868,
+   "motion": 5.86842,
+   "repeat": 0
+  },
+  {
+   "shot": "gather",
+   "count": 107,
+   "brightness": 158.89,
+   "minimum": 219.0,
+   "contrast": 27.49727804155626,
+   "motion": 3.03703,
+   "repeat": 0
+  },
+  {
+   "shot": "hush",
+   "count": 87,
+   "brightness": 160.42,
+   "minimum": 234.0,
+   "contrast": 29.474265460268757,
+   "motion": 4.49946,
+   "repeat": 0
+  },
+  {
+   "shot": "echo",
+   "count": 114,
+   "brightness": 156.99,
+   "minimum": 234.0,
+   "contrast": 30.852547256617353,
+   "motion": 2.97262,
+   "repeat": 0
+  },
+  {
+   "shot": "moonfall",
+   "count": 196,
+   "brightness": 74.58,
+   "minimum": 230.0,
+   "contrast": 36.08677876432251,
+   "motion": 3.29646,
+   "repeat": 0
+  },
+  {
+   "shot": "lift",
+   "count": 107,
+   "brightness": 74.6,
+   "minimum": 240.0,
+   "contrast": 50.50701094807654,
+   "motion": 3.16265,
+   "repeat": 0
+  },
+  {
+   "shot": "eyelight",
+   "count": 130,
+   "brightness": 137.76,
+   "minimum": 236.0,
+   "contrast": 36.46754293159688,
+   "motion": 1.31982,
+   "repeat": 0
+  },
+  {
+   "shot": "unfurl",
+   "count": 104,
+   "brightness": 142.69,
+   "minimum": 232.0,
+   "contrast": 24.92082661675315,
+   "motion": 3.21872,
+   "repeat": 0
+  },
+  {
+   "shot": "galaxy",
+   "count": 136,
+   "brightness": 84.2,
+   "minimum": 232.0,
+   "contrast": 34.5015047858963,
+   "motion": 2.5501,
+   "repeat": 0
+  },
+  {
+   "shot": "silver",
+   "count": 102,
+   "brightness": 144.23,
+   "minimum": 237.0,
+   "contrast": 39.62688392785499,
+   "motion": 4.42788,
+   "repeat": 0
+  },
+  {
+   "shot": "down",
+   "count": 116,
+   "brightness": 153.76,
+   "minimum": 227.0,
+   "contrast": 31.407436953375445,
+   "motion": 3.81867,
+   "repeat": 0
+  },
+  {
+   "shot": "melancholy",
+   "count": 182,
+   "brightness": 112.24,
+   "minimum": 241.0,
+   "contrast": 52.11782046613079,
+   "motion": 1.90844,
+   "repeat": 0
+  },
+  {
+   "shot": "astonished",
+   "count": 226,
+   "brightness": 161.01,
+   "minimum": 234.0,
+   "contrast": 31.835555836097928,
+   "motion": 4.48985,
+   "repeat": 0
+  },
+  {
+   "shot": "relief",
+   "count": 173,
+   "brightness": 115.8,
+   "minimum": 218.0,
+   "contrast": 27.564234050509874,
+   "motion": 4.20089,
+   "repeat": 0
+  },
+  {
+   "shot": "spiral",
+   "count": 180,
+   "brightness": 133.42,
+   "minimum": 221.0,
+   "contrast": 28.783699141056214,
+   "motion": 2.84682,
+   "repeat": 0
+  },
+  {
+   "shot": "november",
+   "count": 282,
+   "brightness": 115.4,
+   "minimum": 228.0,
+   "contrast": 24.531849478526603,
+   "motion": 2.55864,
+   "repeat": 0
+  },
+  {
+   "shot": "slowwalk",
+   "count": 162,
+   "brightness": 75.7,
+   "minimum": 186.0,
+   "contrast": 17.74166589553874,
+   "motion": 1.81437,
+   "repeat": 0
+  },
+  {
+   "shot": "image",
+   "count": 165,
+   "brightness": 43.52,
+   "minimum": 193.0,
+   "contrast": 21.994807094345102,
+   "motion": 2.93457,
+   "repeat": 0
+  },
+  {
+   "shot": "elder",
+   "count": 114,
+   "brightness": 77.02,
+   "minimum": 234.0,
+   "contrast": 35.47362730536131,
+   "motion": 3.18537,
+   "repeat": 0
+  },
+  {
+   "shot": "family",
+   "count": 199,
+   "brightness": 139.35,
+   "minimum": 241.0,
+   "contrast": 33.47398240855057,
+   "motion": 3.32182,
+   "repeat": 0
+  },
+  {
+   "shot": "after",
+   "count": 210,
+   "brightness": 77.66,
+   "minimum": 228.0,
+   "contrast": 32.84142508389054,
+   "motion": 2.18743,
+   "repeat": 0
+  },
+  {
+   "shot": "pipe",
+   "count": 95,
+   "brightness": 63.35,
+   "minimum": 225.0,
+   "contrast": 25.324674109137955,
+   "motion": 1.48576,
+   "repeat": 0
+  },
+  {
+   "shot": "pride",
+   "count": 143,
+   "brightness": 103.39,
+   "minimum": 233.0,
+   "contrast": 41.49241510278778,
+   "motion": 1.74698,
+   "repeat": 0
+  },
+  {
+   "shot": "turn",
+   "count": 234,
+   "brightness": 86.28,
+   "minimum": 191.0,
+   "contrast": 37.68386037526979,
+   "motion": 3.39263,
+   "repeat": 0
+  },
+  {
+   "shot": "solitary",
+   "count": 187,
+   "brightness": 83.12,
+   "minimum": 231.0,
+   "contrast": 35.73632380497386,
+   "motion": 1.75245,
+   "repeat": 0
+  },
+  {
+   "shot": "listen",
+   "count": 180,
+   "brightness": 75.87,
+   "minimum": 213.0,
+   "contrast": 33.01257605378893,
+   "motion": 2.14384,
+   "repeat": 0
+  },
+  {
+   "shot": "newyear",
+   "count": 212,
+   "brightness": 183.46,
+   "minimum": 144.0,
+   "contrast": 39.55844691520178,
+   "motion": 2.3452,
+   "repeat": 0
+  },
+  {
+   "shot": "plum",
+   "count": 103,
+   "brightness": 141.42,
+   "minimum": 229.0,
+   "contrast": 34.0289139056343,
+   "motion": 2.44627,
+   "repeat": 0
+  },
+  {
+   "shot": "petal",
+   "count": 96,
+   "brightness": 140.85,
+   "minimum": 222.0,
+   "contrast": 34.01899176146612,
+   "motion": 5.74525,
+   "repeat": 0
+  },
+  {
+   "shot": "winter",
+   "count": 124,
+   "brightness": 201.47,
+   "minimum": 236.0,
+   "contrast": 17.624710687502848,
+   "motion": 2.30302,
+   "repeat": 0
+  },
+  {
+   "shot": "white",
+   "count": 90,
+   "brightness": 201.95,
+   "minimum": 235.0,
+   "contrast": 20.246302177244498,
+   "motion": 1.59031,
+   "repeat": 0
+  },
+  {
+   "shot": "pale",
+   "count": 105,
+   "brightness": 199.3,
+   "minimum": 235.0,
+   "contrast": 15.358946324133179,
+   "motion": 1.71704,
+   "repeat": 0
+  },
+  {
+   "shot": "ribbon",
+   "count": 118,
+   "brightness": 179.67,
+   "minimum": 233.0,
+   "contrast": 51.268783873887145,
+   "motion": 2.15226,
+   "repeat": 0
+  },
+  {
+   "shot": "hername",
+   "count": 145,
+   "brightness": 162.78,
+   "minimum": 237.0,
+   "contrast": 47.93680913290871,
+   "motion": 2.0734,
+   "repeat": 0
+  },
+  {
+   "shot": "palm",
+   "count": 67,
+   "brightness": 188.23,
+   "minimum": 236.0,
+   "contrast": 37.706168680815594,
+   "motion": 2.4309,
+   "repeat": 0
+  },
+  {
+   "shot": "reach",
+   "count": 64,
+   "brightness": 170.59,
+   "minimum": 234.0,
+   "contrast": 28.72514750254922,
+   "motion": 4.90317,
+   "repeat": 0
+  },
+  {
+   "shot": "firstdance",
+   "count": 193,
+   "brightness": 170.68,
+   "minimum": 236.0,
+   "contrast": 37.52660012339012,
+   "motion": 4.10059,
+   "repeat": 0
+  },
+  {
+   "shot": "sleeve",
+   "count": 188,
+   "brightness": 152.78,
+   "minimum": 236.0,
+   "contrast": 39.71003745743281,
+   "motion": 4.03408,
+   "repeat": 0
+  },
+  {
+   "shot": "second",
+   "count": 137,
+   "brightness": 168.76,
+   "minimum": 237.0,
+   "contrast": 35.085832545098505,
+   "motion": 4.36809,
+   "repeat": 0
+  },
+  {
+   "shot": "almostone",
+   "count": 121,
+   "brightness": 198.21,
+   "minimum": 238.0,
+   "contrast": 38.831228337659766,
+   "motion": 3.32544,
+   "repeat": 0
+  },
+  {
+   "shot": "zen",
+   "count": 220,
+   "brightness": 185.4,
+   "minimum": 149.0,
+   "contrast": 26.066883194711565,
+   "motion": 1.60706,
+   "repeat": 0
+  },
+  {
+   "shot": "february",
+   "count": 238,
+   "brightness": 104.67,
+   "minimum": 165.0,
+   "contrast": 26.863164236592326,
+   "motion": 4.65654,
+   "repeat": 0
+  },
+  {
+   "shot": "danceagain",
+   "count": 161,
+   "brightness": 121.68,
+   "minimum": 235.0,
+   "contrast": 31.558563577601756,
+   "motion": 11.49936,
+   "repeat": 0
+  },
+  {
+   "shot": "eruption",
+   "count": 124,
+   "brightness": 110.05,
+   "minimum": 236.0,
+   "contrast": 34.71521300603932,
+   "motion": 11.50706,
+   "repeat": 0
+  },
+  {
+   "shot": "absence",
+   "count": 93,
+   "brightness": 110.51,
+   "minimum": 228.0,
+   "contrast": 23.589652676145096,
+   "motion": 3.03686,
+   "repeat": 0
+  },
+  {
+   "shot": "boot",
+   "count": 100,
+   "brightness": 72.08,
+   "minimum": 223.0,
+   "contrast": 35.13589893691489,
+   "motion": 5.38125,
+   "repeat": 0
+  },
+  {
+   "shot": "strangers",
+   "count": 107,
+   "brightness": 102.55,
+   "minimum": 229.0,
+   "contrast": 26.843326210845355,
+   "motion": 7.53971,
+   "repeat": 0
+  },
+  {
+   "shot": "invasion",
+   "count": 100,
+   "brightness": 110.01,
+   "minimum": 227.0,
+   "contrast": 22.65444116274328,
+   "motion": 5.30451,
+   "repeat": 0
+  },
+  {
+   "shot": "fear",
+   "count": 93,
+   "brightness": 110.96,
+   "minimum": 214.0,
+   "contrast": 37.57582320266454,
+   "motion": 5.18515,
+   "repeat": 0
+  },
+  {
+   "shot": "shock",
+   "count": 80,
+   "brightness": 190.4,
+   "minimum": 236.0,
+   "contrast": 32.39548541159273,
+   "motion": 3.69632,
+   "repeat": 0
+  },
+  {
+   "shot": "fallen",
+   "count": 118,
+   "brightness": 184.63,
+   "minimum": 214.0,
+   "contrast": 16.7168642500157,
+   "motion": 1.78442,
+   "repeat": 0
+  },
+  {
+   "shot": "bound",
+   "count": 89,
+   "brightness": 104.91,
+   "minimum": 236.0,
+   "contrast": 18.275638841475413,
+   "motion": 1.69139,
+   "repeat": 0
+  },
+  {
+   "shot": "grief",
+   "count": 111,
+   "brightness": 118.2,
+   "minimum": 236.0,
+   "contrast": 28.011826002268844,
+   "motion": 2.48248,
+   "repeat": 0
+  },
+  {
+   "shot": "lookback",
+   "count": 173,
+   "brightness": 98.42,
+   "minimum": 6.0,
+   "contrast": 15.877429701737812,
+   "motion": 3.76943,
+   "repeat": 0
+  },
+  {
+   "shot": "april",
+   "count": 192,
+   "brightness": 66.67,
+   "minimum": 0.0,
+   "contrast": 38.30953913363747,
+   "motion": 1.27591,
+   "repeat": 1
+  },
+  {
+   "shot": "eaves",
+   "count": 200,
+   "brightness": 83.06,
+   "minimum": 239.0,
+   "contrast": 42.94768474898052,
+   "motion": 1.3366,
+   "repeat": 0
+  },
+  {
+   "shot": "ceiling",
+   "count": 152,
+   "brightness": 47.75,
+   "minimum": 87.0,
+   "contrast": 19.67791684760059,
+   "motion": 1.2684,
+   "repeat": 0
+  },
+  {
+   "shot": "window",
+   "count": 182,
+   "brightness": 81.16,
+   "minimum": 239.0,
+   "contrast": 37.16729617352327,
+   "motion": 1.47804,
+   "repeat": 0
+  },
+  {
+   "shot": "room",
+   "count": 89,
+   "brightness": 62.27,
+   "minimum": 163.0,
+   "contrast": 29.537727346779114,
+   "motion": 1.99619,
+   "repeat": 0
+  },
+  {
+   "shot": "letter",
+   "count": 199,
+   "brightness": 63.45,
+   "minimum": 204.0,
+   "contrast": 38.135930528245964,
+   "motion": 0.72343,
+   "repeat": 0
+  },
+  {
+   "shot": "ripples",
+   "count": 251,
+   "brightness": 30.92,
+   "minimum": 30.0,
+   "contrast": 18.49067991123782,
+   "motion": 1.17866,
+   "repeat": 0
+  },
+  {
+   "shot": "return",
+   "count": 191,
+   "brightness": 147.55,
+   "minimum": 33.0,
+   "contrast": 30.60465719625883,
+   "motion": 3.73532,
+   "repeat": 0
+  },
+  {
+   "shot": "passage",
+   "count": 114,
+   "brightness": 106.74,
+   "minimum": 234.0,
+   "contrast": 33.06820812457037,
+   "motion": 3.29499,
+   "repeat": 0
+  },
+  {
+   "shot": "homecoming",
+   "count": 99,
+   "brightness": 155.57,
+   "minimum": 233.0,
+   "contrast": 31.67937075251117,
+   "motion": 5.70801,
+   "repeat": 0
+  },
+  {
+   "shot": "species",
+   "count": 141,
+   "brightness": 97.75,
+   "minimum": 241.0,
+   "contrast": 38.289724648530544,
+   "motion": 1.84692,
+   "repeat": 0
+  },
+  {
+   "shot": "fifteen",
+   "count": 167,
+   "brightness": 66.0,
+   "minimum": 211.0,
+   "contrast": 29.05936055283189,
+   "motion": 2.49703,
+   "repeat": 0
+  },
+  {
+   "shot": "archive",
+   "count": 178,
+   "brightness": 69.18,
+   "minimum": 230.0,
+   "contrast": 33.754443649365975,
+   "motion": 2.336,
+   "repeat": 0
+  },
+  {
+   "shot": "wound",
+   "count": 206,
+   "brightness": 90.6,
+   "minimum": 234.0,
+   "contrast": 31.684805192832304,
+   "motion": 3.11882,
+   "repeat": 0
+  },
+  {
+   "shot": "province",
+   "count": 102,
+   "brightness": 135.62,
+   "minimum": 217.0,
+   "contrast": 29.3766913924546,
+   "motion": 2.85649,
+   "repeat": 0
+  },
+  {
+   "shot": "younger",
+   "count": 132,
+   "brightness": 159.71,
+   "minimum": 237.0,
+   "contrast": 33.766088935248455,
+   "motion": 2.69821,
+   "repeat": 0
+  },
+  {
+   "shot": "waiting",
+   "count": 96,
+   "brightness": 167.17,
+   "minimum": 235.0,
+   "contrast": 30.784984362894505,
+   "motion": 3.59002,
+   "repeat": 0
+  },
+  {
+   "shot": "keep",
+   "count": 122,
+   "brightness": 156.02,
+   "minimum": 235.0,
+   "contrast": 40.862123472530214,
+   "motion": 3.32875,
+   "repeat": 0
+  },
+  {
+   "shot": "comet",
+   "count": 145,
+   "brightness": 106.44,
+   "minimum": 217.0,
+   "contrast": 31.337377675016363,
+   "motion": 2.5641,
+   "repeat": 0
+  },
+  {
+   "shot": "soul",
+   "count": 203,
+   "brightness": 136.23,
+   "minimum": 236.0,
+   "contrast": 32.13260543529581,
+   "motion": 4.79811,
+   "repeat": 0
+  },
+  {
+   "shot": "wind",
+   "count": 134,
+   "brightness": 146.58,
+   "minimum": 33.0,
+   "contrast": 26.18319716618444,
+   "motion": 2.55919,
+   "repeat": 0
+  },
+  {
+   "shot": "coda",
+   "count": 74,
+   "brightness": 33.49,
+   "minimum": 0.0,
+   "contrast": 19.429599948534324,
+   "motion": 2.64084,
+   "repeat": 0
+  }
+ ],
+ "black": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  10261,
+  10262,
+  10263,
+  10264,
+  10265,
+  10266,
+  10267,
+  10268,
+  10269,
+  10270,
+  13560,
+  13561,
+  13632,
+  13633
+ ],
+ "whiteout": [],
+ "exact_repeats": [
+  0,
+  10266
+ ]
+}

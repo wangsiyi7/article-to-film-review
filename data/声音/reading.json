@@ -1,0 +1,21 @@
+{
+  "samples": 27268000,
+  "rate": 48000,
+  "channels": 2,
+  "pre": {
+    "integrated": -18.7,
+    "range": 5.1,
+    "peak": -0.5
+  },
+  "gain": 2.1999999999999993,
+  "master": {
+    "integrated": -16.7,
+    "range": 4.9,
+    "peak": -1.7
+  },
+  "tracks": [
+    "voice/full/narration.wav",
+    "score/full/output/ZhaoHui-reading-score.wav",
+    "audio/full/soundscape.wav"
+  ]
+}

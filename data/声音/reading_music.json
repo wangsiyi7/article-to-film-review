@@ -1,0 +1,13 @@
+{
+  "before": {
+    "integrated": -26.6,
+    "range": 12.6,
+    "peak": -9.0
+  },
+  "db": 7.17,
+  "after": {
+    "integrated": -19.5,
+    "range": 12.6,
+    "peak": -1.9
+  }
+}

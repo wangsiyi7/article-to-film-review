@@ -1,0 +1,54 @@
+﻿节点代码,北京时间,距开工秒,依据
+start,2026-12-14T23:52:43.720+08:00,0.0,会话时间戳
+request,2026-12-14T23:53:05.015+08:00,21.295,会话时间戳
+draft,2026-12-15T00:00:55.940+08:00,492.22,editorial/原作校读.md / 末写
+script,2026-12-15T00:04:30.283+08:00,706.564,editorial/voice.txt / 末写
+treatment,2026-12-15T00:08:43.259+08:00,959.539,会话时间戳
+score,2026-12-15T00:29:47.889+08:00,2224.169,score/output/ZhaoHui-score.wav / 末写
+second,2026-12-15T00:33:22.174+08:00,2438.454,会话时间戳
+redirect,2026-12-15T00:36:28.947+08:00,2625.227,会话时间戳
+fx,2026-12-15T00:38:26.854+08:00,2743.134,audio/soundscape.wav / 末写
+engine,2026-12-15T00:51:41.165+08:00,3537.446,check3d/stage.jpg / 创建
+crane,2026-12-15T00:57:51.154+08:00,3907.435,check3d/crane00.jpg / 创建
+duet,2026-12-15T01:03:58.319+08:00,4274.6,check3d/duet4.jpg / 创建
+oldVoice,2026-12-15T01:04:46.514+08:00,4322.794,voice/intimate/narration.wav / 末写
+fullFx,2026-12-15T01:29:32.461+08:00,5808.741,audio/full/soundscape.wav / 末写
+fullScore,2026-12-15T01:31:46.257+08:00,5942.538,score/full/output/ZhaoHui-reading-score.wav / 末写
+model,2026-12-15T01:31:55.026+08:00,5951.306,export/production/曌·慧 · 模型库.blend / 末写
+stageDone,2026-12-15T01:36:05.207+08:00,6201.487,export/production/SHA256SUMS.txt / 末写
+test,2026-12-15T01:40:31.150+08:00,6467.431,masters/film_test/take00465.mp4 / 末写
+shoot,2026-12-15T01:47:44.965+08:00,6901.246,章日志与章视频时间
+preview,2026-12-15T02:04:04.897+08:00,7881.177,会话时间戳
+endPreview,2026-12-15T02:08:07.627+08:00,8123.908,check3d/ends/film6.jpg / 末写
+authoringIn,2026-12-15T02:21:27.521+08:00,8923.801,studio/viewer.py / 创建
+TTS,2026-12-15T02:53:23.844+08:00,10840.124,会话时间戳
+installer,2026-12-15T02:56:06.639+08:00,11002.92,delivery/曌·慧 · 可旋转三维片场.zip / 末写
+voiceTry,2026-12-15T03:03:10.665+08:00,11426.945,voice/seed3/opening-yichen.wav / 末写
+dubIn,2026-12-15T03:12:41.135+08:00,11997.416,voice/seed3/film/line001.wav / 创建
+dubFilmLast,2026-12-15T03:17:32.074+08:00,12288.354,voice/seed3/film/line078.wav / 末写
+filmSeed,2026-12-15T03:24:00.525+08:00,12676.806,voice/seed3/film/narration.wav / 创建
+dubReadLast,2026-12-15T03:24:05.005+08:00,12681.285,voice/seed3/reading/line111.wav / 末写
+filmEnd,2026-12-15T03:37:51.530+08:00,13507.81,章日志与章视频时间
+readIn,2026-12-15T03:38:07.097+08:00,13523.377,章日志与章视频时间
+theater,2026-12-15T03:40:02.075+08:00,13638.355,masters/checks/film_4k.json / 创建
+first,2026-12-15T03:41:36.791+08:00,13733.071,会话时间戳
+light,2026-12-15T03:57:42.251+08:00,14698.532,masters/checks/film_light.json / 创建
+defect,2026-12-15T04:06:07.414+08:00,15203.694,会话时间戳
+network,2026-12-15T04:53:52.817+08:00,18069.097,会话时间戳
+dubOut,2026-12-15T05:05:34.065+08:00,18770.346,voice/seed3/reading/line086_pick.wav / 末写
+newMix,2026-12-15T05:09:27.393+08:00,19003.674,masters/mix/film_seed.wav / 末写
+newMixEnd,2026-12-15T05:11:03.438+08:00,19099.719,masters/mix/reading_seed.wav / 末写
+patchIn,2026-12-15T05:15:02.123+08:00,19338.403,delivery/曌·慧 · 电影版 · 4K.mp4 / 创建
+patchOut,2026-12-15T05:23:55.001+08:00,19871.282,delivery/轻量放映/曌·慧 · 电影版 · 轻量.mp4 / 末写
+fixed,2026-12-15T05:28:47.124+08:00,20163.404,会话时间戳
+readEnd,2026-12-15T05:49:53.211+08:00,21429.492,章日志与章视频时间
+checkFilm,2026-12-15T05:50:51.976+08:00,21488.256,masters/checks/film_light_decode.json / 末写
+reading4k,2026-12-15T05:53:47.272+08:00,21663.553,delivery/曌·慧 · 原作伴读 · 4K.mp4 / 末写
+reader,2026-12-15T05:53:57.025+08:00,21673.306,masters/checks/reading_4k.json / 创建
+readerShortIn,2026-12-15T05:55:29.511+08:00,21765.791,delivery/轻量放映/曌·慧 · 原作伴读 · 轻量.mp4 / 创建
+readerQC,2026-12-15T06:26:12.226+08:00,23608.506,masters/checks/reading_4k_decode.json / 末写
+readingShort,2026-12-15T06:27:06.965+08:00,23663.245,delivery/轻量放映/曌·慧 · 原作伴读 · 轻量.mp4 / 末写
+readerLight,2026-12-15T06:27:10.051+08:00,23666.332,masters/checks/reading_light.json / 创建
+final,2026-12-15T06:30:12.707+08:00,23848.988,masters/checks/reading_light_decode.json / 末写
+manifest,2026-12-15T06:38:46.467+08:00,24362.748,delivery/成片与工程校验.txt / 末写
+end,2026-12-15T06:42:33.355+08:00,24589.635,会话时间戳
